@@ -1,0 +1,13 @@
+# Security: Never upload the environment file
+.env
+
+# Database: Do not upload your local database
+db.sqlite3
+
+# Python: Ignore compiled files and folders
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment: Ignore the virtual environment folder
+djangoenv/
